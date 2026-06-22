@@ -1,0 +1,86 @@
+﻿# Python virtual environments
+.dic/
+.vscode/
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+
+# Raw and generated data
+data/raw/
+data/interim/
+data/processed/qub/images_raw_rgb/
+data/processed/qub/images_bg_subtracted_rgb/
+data/processed/qub/images_lab/
+data/processed/qub/images_lab_preview/
+
+# Large generated outputs
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Logs
+*.log
+
+# --- DIC project data policy ---
+# Virtual environments
+.dic/
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw and intermediate data
+data/raw/
+data/interim/
+
+# Large processed image data shared via external drive
+data/processed/qub/images_raw_rgb/
+data/processed/qub/images_bg_subtracted_rgb/
+data/processed/qub/images_lab/
+data/processed/qub/images_lab_preview/
+data/processed/qub/qc/
+
+# Model outputs and generated results
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# OS/editor
+.DS_Store
+Thumbs.db
